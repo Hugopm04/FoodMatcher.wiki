@@ -1,1 +1,1 @@
-Welcome to the FoodMatcher wiki!
+Bienvenido a la wiki de FoodMatcher!
